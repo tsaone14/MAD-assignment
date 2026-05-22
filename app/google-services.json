@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "230441633937",
+    "project_id": "cathnests",
+    "storage_bucket": "cathnests.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230441633937:android:085d1314d52719b4a99730",
+        "android_client_info": {
+          "package_name": "com.example.cathnests"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZWBE1E3jv5EUu8AlMWfNsr189N0nEHmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Filter Listings"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1E3A5F" />
+
+        <EditText
+            android:id="@+id/edtMaxPrice"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Maximum Price"
+            android:inputType="number"
+            android:layout_marginTop="24dp"
+            android:padding="14dp" />
+
+        <!-- Location Filter -->
+        <EditText
+            android:id="@+id/edtLocation"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Location"
+            android:layout_marginTop="12dp"
+            android:padding="14dp" />
+
+        <!-- Date Filter -->
+        <EditText
+            android:id="@+id/edtDate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Available Before Date (YYYY-MM-DD)"
+            android:layout_marginTop="12dp"
+            android:padding="14dp" />
+
+        <Button
+            android:id="@+id/btnApplyFilter"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Apply Filter"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#1E88E5"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</ScrollView>

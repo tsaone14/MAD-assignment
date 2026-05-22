@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reserve Room"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1E3A5F" />
+
+        <TextView
+            android:id="@+id/txtReservationDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Room details will appear here"
+            android:textSize="17sp"
+            android:textColor="#444444"
+            android:layout_marginTop="18dp" />
+
+        <EditText
+            android:id="@+id/edtStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Student Name"
+            android:layout_marginTop="24dp"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtPhone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:layout_marginTop="12dp"
+            android:padding="14dp" />
+        <EditText
+            android:id="@+id/edtCardNumber"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Card Number"
+            android:inputType="number"
+            android:maxLength="16"
+            android:layout_marginTop="12dp"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtExpiry"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Expiry Date MM/YY"
+            android:layout_marginTop="12dp"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtCvv"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="CVV"
+            android:inputType="numberPassword"
+            android:maxLength="3"
+            android:layout_marginTop="12dp"
+            android:padding="14dp" />
+
+        <Spinner
+            android:id="@+id/spinnerPaymentPlan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnPayDeposit"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Pay Deposit and Reserve"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#43A047"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>
